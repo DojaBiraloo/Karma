@@ -1,0 +1,10 @@
+logs
+*.logs
+
+KarmaClothing/node_modules/
+backend/node_modules/
+
+KarmaClothing/.env
+backend/.env
+
+.DS_Store
